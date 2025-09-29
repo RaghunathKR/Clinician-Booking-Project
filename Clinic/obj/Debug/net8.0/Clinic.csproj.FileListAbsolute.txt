@@ -1,0 +1,121 @@
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\Users\Manny\Downloads\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\Users\Manny\Downloads\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\Users\Manny\Downloads\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\Users\Manny\Downloads\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\CAD\Sem 2\PG8551- Web Technology\Exams\Final Exam\final-starting-code\final-starting-code-2\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+E:\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+E:\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+E:\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+E:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+E:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+E:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+E:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+E:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+E:\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+E:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+E:\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll
+F:\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.deps.json
+F:\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.dll
+F:\final-starting-code\Clinic\bin\Debug\net8.0\Clinic.pdb
+F:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+F:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfoInputs.cache
+F:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.AssemblyInfo.cs
+F:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.csproj.CoreCompileInputs.cache
+F:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.dll
+F:\final-starting-code\Clinic\obj\Debug\net8.0\refint\Clinic.dll
+F:\final-starting-code\Clinic\obj\Debug\net8.0\Clinic.pdb
+F:\final-starting-code\Clinic\obj\Debug\net8.0\ref\Clinic.dll

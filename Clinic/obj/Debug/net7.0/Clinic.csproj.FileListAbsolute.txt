@@ -1,0 +1,11 @@
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\bin\Debug\net7.0\Clinic.deps.json
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\bin\Debug\net7.0\Clinic.dll
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\bin\Debug\net7.0\Clinic.pdb
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\Clinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\Clinic.AssemblyInfoInputs.cache
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\Clinic.AssemblyInfo.cs
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\Clinic.csproj.CoreCompileInputs.cache
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\Clinic.dll
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\refint\Clinic.dll
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\Clinic.pdb
+C:\Users\Manny\Documents\My\Conestoga\PROG8551\Week 15\ClinicApp\final-starting-code\Clinic\obj\Debug\net7.0\ref\Clinic.dll

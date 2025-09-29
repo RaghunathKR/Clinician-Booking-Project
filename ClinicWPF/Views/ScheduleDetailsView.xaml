@@ -1,0 +1,407 @@
+<UserControl x:Class="ClinicWPF.Views.ScheduleDetailsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:val="clr-namespace:ClinicWPF.Validation"
+             xmlns:ce="clr-namespace:Clinic.Entities;assembly=Clinic">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,30">
+            <TextBlock Text="📋 Schedule Details" 
+                       FontSize="28" FontWeight="Bold" 
+                       Foreground="{StaticResource TextPrimaryBrush}"/>
+            <TextBlock Text="{Binding Schedule.Name}" 
+                       FontSize="20" Margin="0,5,0,0" 
+                       Foreground="{StaticResource TextPrimaryBrush}"/>
+            <TextBlock Text="{Binding Schedule.DateCreated, StringFormat='Created: {0:MM/dd/yyyy HH:mm}'}" 
+                       FontStyle="Italic" Margin="0,5,0,0" 
+                       Foreground="{StaticResource TextSecondaryBrush}"/>
+        </StackPanel>
+
+        <!-- Action Buttons -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,20">
+            <Button Content="⬅️ Back to List" Command="{Binding BackToListCommand}" 
+                    Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,10,0"/>
+            <Button Content="🗑️ Delete Schedule" Command="{Binding DeleteScheduleCommand}" 
+                    Style="{StaticResource DangerButtonStyle}">
+                <Button.Visibility>
+                    <Binding Path="IsAdmin" Converter="{StaticResource BoolToVisibilityConverter}"/>
+                </Button.Visibility>
+            </Button>
+        </StackPanel>
+
+        <!-- Tab Control -->
+        <TabControl Grid.Row="2">
+            
+            <!-- Clinicians Tab -->
+            <TabItem Header="👨‍⚕️ Clinicians">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Add Clinician Form -->
+                    <Border Grid.Row="0" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6" Padding="20" Margin="0,0,0,20">
+                        <StackPanel>
+                            <TextBlock Text="Add New Clinician" 
+                                       FontSize="18" FontWeight="SemiBold" 
+                                       Margin="0,0,0,20"/>
+                            
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="150"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Grid.Row="0" Grid.Column="0" Text="Professional ID:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="0" Grid.Column="1" Height="35" Margin="0,0,0,10">
+                                    <TextBox.Text>
+                                        <Binding Path="NewClinician.ProfessionalRegistrationNumber" UpdateSourceTrigger="PropertyChanged">
+                                            <Binding.ValidationRules>
+                                                <val:RegexValidationRule AllowEmpty="False"
+                                                                         Pattern="^[A-Z]{3}-\d{6}$"
+                                                                         ErrorMessage="Use ABC-123456 format."/>
+                                            </Binding.ValidationRules>
+                                        </Binding>
+                                    </TextBox.Text>
+                                </TextBox>
+
+                                <TextBlock Grid.Row="1" Grid.Column="0" Text="First Name:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding NewClinician.FirstName}" 
+                                         Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="2" Grid.Column="0" Text="Last Name:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding NewClinician.LastName}" 
+                                         Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="3" Grid.Column="0" Text="Specialty:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding NewClinician.Specialty}" 
+                                         Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="4" Grid.Column="0" Text="Availability:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <ComboBox Grid.Row="4" Grid.Column="1" SelectedItem="{Binding NewClinician.Availability}" 
+                                          Height="35" Margin="0,0,0,10">
+                                    <ComboBoxItem Content="Full Time"/>
+                                    <ComboBoxItem Content="Part Time"/>
+                                    <ComboBoxItem Content="Weekends Only"/>
+                                    <ComboBoxItem Content="Evenings Only"/>
+                                    <ComboBoxItem Content="On Call"/>
+                                </ComboBox>
+
+                                <TextBlock Grid.Row="5" Grid.Column="0" Text="Working Hours:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="5" Grid.Column="1" Text="{Binding NewClinician.WorkingHours}" 
+                                         Height="35" Margin="0,0,0,10" 
+                                         ToolTip="e.g., Mon-Fri 9AM-5PM, Sat 9AM-1PM"/>
+
+                                <TextBlock Grid.Row="6" Grid.Column="0" Text="Contact Number:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="6" Grid.Column="1" Height="35" Margin="0,0,0,10">
+                                    <TextBox.Text>
+                                        <Binding Path="NewClinician.ContactNumber" UpdateSourceTrigger="PropertyChanged">
+                                            <Binding.ValidationRules>
+                                                <val:RegexValidationRule AllowEmpty="True"
+                                                                         Pattern="^\d{3}-\d{3}-\d{4}$"
+                                                                         ErrorMessage="Use 123-123-1234 format."/>
+                                            </Binding.ValidationRules>
+                                        </Binding>
+                                    </TextBox.Text>
+                                </TextBox>
+
+                                <TextBlock Grid.Row="7" Grid.Column="0" Text="Email:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="7" Grid.Column="1" Height="35" Margin="0,0,0,10">
+                                    <TextBox.Text>
+                                        <Binding Path="NewClinician.Email" UpdateSourceTrigger="PropertyChanged">
+                                            <Binding.ValidationRules>
+                                                <val:RegexValidationRule AllowEmpty="True"
+                                                                         Pattern="^[^@\s]+@[^@\s]+\.[^@\s]+$"
+                                                                         ErrorMessage="Enter a valid email (e.g., name@example.com)."/>
+                                            </Binding.ValidationRules>
+                                        </Binding>
+                                    </TextBox.Text>
+                                </TextBox>
+                            </Grid>
+
+                            <Button Content="➕ Add Clinician" Command="{Binding AddClinicianCommand}" 
+                                    Style="{StaticResource SuccessButtonStyle}" 
+                                    HorizontalAlignment="Right" Margin="0,10,0,0"
+                                    Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Clinicians List -->
+                    <Border Grid.Row="1" Height="300" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6">
+                        <DataGrid ItemsSource="{Binding Clinicians}" 
+                                  AutoGenerateColumns="False" IsReadOnly="True">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding ClinicianId}" Width="60"/>
+                                <DataGridTextColumn Header="Professional ID" Binding="{Binding ProfessionalRegistrationNumber}" Width="150"/>
+                                <DataGridTextColumn Header="First Name" Binding="{Binding FirstName}" Width="120"/>
+                                <DataGridTextColumn Header="Last Name" Binding="{Binding LastName}" Width="120"/>
+                                <DataGridTextColumn Header="Specialty" Binding="{Binding Specialty}" Width="150"/>
+                                <DataGridTextColumn Header="Availability" Binding="{Binding Availability}" Width="120"/>
+                                <DataGridTextColumn Header="Working Hours" Binding="{Binding WorkingHours}" Width="200"/>
+                                <DataGridTextColumn Header="Contact" Binding="{Binding ContactNumber}" Width="120"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+
+                    <!-- Add Availability Form -->
+                    <Border Grid.Row="2" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6" Padding="20" Margin="0,20,0,20">
+                        <StackPanel>
+                            <TextBlock Text="Add Clinician Availability" 
+                                       FontSize="18" FontWeight="SemiBold" 
+                                       Margin="0,0,0,20"/>
+
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="150"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Grid.Row="0" Grid.Column="0" Text="Clinician:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <ComboBox Grid.Row="0" Grid.Column="1" 
+                                          ItemsSource="{Binding Clinicians}"
+                                          SelectedValuePath="ClinicianId"
+                                          DisplayMemberPath="FullName"
+                                          SelectedValue="{Binding NewAvailabilityClinicianId, Mode=TwoWay}"
+                                          Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="1" Grid.Column="0" Text="Start (Date &amp; Time):" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal">
+                                    <DatePicker SelectedDate="{Binding NewAvailabilityDate}" Width="160"/>
+                                    <TextBox Width="100" Margin="10,0,0,0" ToolTip="HH:mm">
+                                        <TextBox.Text>
+                                            <Binding Path="NewAvailabilityStartTime" UpdateSourceTrigger="PropertyChanged">
+                                                <Binding.ValidationRules>
+                                                    <val:RegexValidationRule AllowEmpty="False"
+                                                                             Pattern="^([01]\\d|2[0-3]):[0-5]\\d$"
+                                                                             ErrorMessage="Use 24h time like 09:00"/>
+                                                </Binding.ValidationRules>
+                                            </Binding>
+                                        </TextBox.Text>
+                                    </TextBox>
+                                </StackPanel>
+
+                                <TextBlock Grid.Row="2" Grid.Column="0" Text="End (Date &amp; Time):" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Horizontal">
+                                    <DatePicker SelectedDate="{Binding NewAvailabilityDate}" Width="160"/>
+                                    <TextBox Width="100" Margin="10,0,0,0" ToolTip="HH:mm">
+                                        <TextBox.Text>
+                                            <Binding Path="NewAvailabilityEndTime" UpdateSourceTrigger="PropertyChanged">
+                                                <Binding.ValidationRules>
+                                                    <val:RegexValidationRule AllowEmpty="False"
+                                                                             Pattern="^([01]\\d|2[0-3]):[0-5]\\d$"
+                                                                             ErrorMessage="Use 24h time like 09:30"/>
+                                                </Binding.ValidationRules>
+                                            </Binding>
+                                        </TextBox.Text>
+                                    </TextBox>
+                                </StackPanel>
+                            </Grid>
+
+                            <Button Content="➕ Add Availability" Command="{Binding AddAvailabilityCommand}" 
+                                    Style="{StaticResource SuccessButtonStyle}" 
+                                    HorizontalAlignment="Right" Margin="0,10,0,0"
+                                    Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Availability List -->
+                    <Border Grid.Row="3" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6">
+                        <DataGrid ItemsSource="{Binding AvailabilitySlots}" AutoGenerateColumns="False" IsReadOnly="True">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Clinician" Binding="{Binding Clinician.FullName}" Width="200"/>
+                                <DataGridTextColumn Header="Start" Binding="{Binding StartDateTime, StringFormat=MM/dd/yyyy HH:mm}" Width="160"/>
+                                <DataGridTextColumn Header="End" Binding="{Binding EndDateTime, StringFormat=MM/dd/yyyy HH:mm}" Width="160"/>
+                                <DataGridCheckBoxColumn Header="Booked" Binding="{Binding IsBooked}" Width="80"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+                </Grid>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Appointments Tab -->
+            <TabItem Header="📅 Appointments">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Appointment Statistics -->
+                    <Border Grid.Row="0" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6" Padding="15" Margin="0,0,0,20">
+                        <StackPanel Orientation="Horizontal">
+                            <Border Background="{StaticResource PrimaryBrush}" CornerRadius="4" Padding="10,5" Margin="0,0,15,0">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="👥 In-Person: " FontWeight="Bold" Foreground="White"/>
+                                    <TextBlock Text="{Binding InPersonCount}" Foreground="White" FontWeight="Bold"/>
+                                </StackPanel>
+                            </Border>
+                            <Border Background="{StaticResource SuccessBrush}" CornerRadius="4" Padding="10,5" Margin="0,0,15,0">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="📞 Phone: " FontWeight="Bold" Foreground="White"/>
+                                    <TextBlock Text="{Binding PhoneCount}" Foreground="White" FontWeight="Bold"/>
+                                </StackPanel>
+                            </Border>
+                            <Border Background="{StaticResource AccentBrush}" CornerRadius="4" Padding="10,5">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="📹 Video: " FontWeight="Bold" Foreground="White"/>
+                                    <TextBlock Text="{Binding VideoCount}" Foreground="White" FontWeight="Bold"/>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Add Appointment Form -->
+                    <Border Grid.Row="1" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6" Padding="20" Margin="0,0,0,20">
+                        <StackPanel>
+                            <TextBlock Text="Add New Appointment" 
+                                       FontSize="18" FontWeight="SemiBold" 
+                                       Margin="0,0,0,20"/>
+                            
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="150"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Grid.Row="0" Grid.Column="0" Text="Patient Name:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding NewAppointment.PatientName}" 
+                                         Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="1" Grid.Column="0" Text="Appointment Type:" 
+                                           VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <ComboBox Grid.Row="1" Grid.Column="1" 
+                                          SelectedValue="{Binding NewAppointment.AppointmentType, Mode=TwoWay}"
+                                          SelectedValuePath="Tag"
+                                          Height="35" Margin="0,0,0,10">
+                                    <ComboBoxItem Content="In Person" Tag="{x:Static ce:AppointmentTypeOptions.InPerson}"/>
+                                    <ComboBoxItem Content="Phone" Tag="{x:Static ce:AppointmentTypeOptions.Phone}"/>
+                                    <ComboBoxItem Content="Video" Tag="{x:Static ce:AppointmentTypeOptions.Video}"/>
+                                </ComboBox>
+
+                                <TextBlock Grid.Row="2" Grid.Column="0" Text="Appointment Date:" 
+                                            VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <DatePicker Grid.Row="2" Grid.Column="1" SelectedDate="{Binding SelectedAppointmentDate, Mode=TwoWay}" 
+                                            Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="3" Grid.Column="0" Text="Appointment Time (HH:mm):" 
+                                            VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <ComboBox Grid.Row="3" Grid.Column="1"
+                                          ItemsSource="{Binding AvailableTimes}"
+                                          SelectedItem="{Binding NewAppointmentTime, Mode=TwoWay}"
+                                          IsEditable="True"
+                                          IsTextSearchEnabled="True"
+                                          Height="35" Margin="0,0,0,10"/>
+
+                                <TextBlock Grid.Row="4" Grid.Column="0" Text="Clinician:" 
+                                            VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,10,0"/>
+                                <ComboBox Grid.Row="4" Grid.Column="1" 
+                                          ItemsSource="{Binding Clinicians}"
+                                          SelectedValuePath="ClinicianId"
+                                          DisplayMemberPath="FullName"
+                                          SelectedValue="{Binding SelectedClinicianIdForAppointment, Mode=TwoWay}"
+                                          Height="35" Margin="0,0,0,10"/>
+
+                                <!-- Spacer to avoid label overlap in some DPI/layouts -->
+                                <TextBlock Grid.Row="5" Grid.Column="0"/>
+                            </Grid>
+
+                            <Button Content="➕ Add Appointment" Command="{Binding AddAppointmentCommand}" 
+                                    Style="{StaticResource SuccessButtonStyle}" 
+                                    HorizontalAlignment="Right" Margin="0,10,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Appointments List -->
+                    <Border Grid.Row="2" Background="{StaticResource SurfaceBrush}" 
+                            BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                            CornerRadius="6">
+                        <DataGrid ItemsSource="{Binding Appointments}" 
+                                  AutoGenerateColumns="False" IsReadOnly="True">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding AppointmentId}" Width="60"/>
+                                <DataGridTextColumn Header="Patient Name" Binding="{Binding PatientName}" Width="200"/>
+                                <DataGridTextColumn Header="Type" Binding="{Binding AppointmentType}" Width="100"/>
+                                <DataGridTextColumn Header="Date" Binding="{Binding AppointmentDate, StringFormat=MM/dd/yyyy}" Width="120"/>
+                                <DataGridTextColumn Header="Time" Binding="{Binding AppointmentDate, StringFormat=HH:mm}" Width="80"/>
+                                <DataGridTextColumn Header="Clinician" Binding="{Binding Clinician.FullName}" Width="200"/>
+                                <DataGridTemplateColumn Header="Actions" Width="120">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <Button Content="Cancel" Command="{Binding DataContext.CancelAppointmentCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}" 
+                                                    CommandParameter="{Binding}" Style="{StaticResource DangerButtonStyle}">
+                                                <Button.Visibility>
+                                                    <Binding Path="IsAdmin" RelativeSource="{RelativeSource AncestorType=Window}" Converter="{StaticResource BoolToVisibilityConverter}"/>
+                                                </Button.Visibility>
+                                            </Button>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+                </Grid>
+                </ScrollViewer>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</UserControl> 

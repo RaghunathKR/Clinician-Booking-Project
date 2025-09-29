@@ -1,0 +1,263 @@
+﻿@model ClinicApp.Models.ScheduleDetailsViewModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Schedule Details</h1>
+
+@if (TempData["LastActionMessage"] != null)
+{
+    <div class="alert alert-info alert-dismissible fade show" role="alert">
+        @TempData["LastActionMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div>
+    <h2>Schedule Information</h2>
+    <p><strong>Name:</strong> @Model.Schedule.Name</p>
+    <p><strong>ID:</strong> @Model.Schedule.ScheduleId</p>
+    @if (User.IsInRole("Admin"))
+    {
+        <form asp-controller="Schedule" asp-action="GetDeleteRequestById" asp-route-id="@Model.Schedule.ScheduleId" method="get" class="mt-2">
+            <button type="submit" class="btn btn-danger btn-sm">Delete Schedule</button>
+        </form>
+    }
+</div>
+
+<div>
+    <h3>Clinicians</h3>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Professional Registration Number</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var clinician in Model.Schedule.Clinicians)
+            {
+                <tr>
+                    <td>@clinician.ProfessionalRegistrationNumber</td>
+                    <td>@clinician.FirstName</td>
+                    <td>@clinician.LastName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (User.IsInRole("Admin"))
+    {
+        <h4>Add New Clinician</h4>
+        <form asp-action="AddClinician" asp-route-id="@Model.Schedule.ScheduleId" method="post">
+            <div class="form-group">
+                <label asp-for="NewClinician.ProfessionalRegistrationNumber"></label>
+                <input asp-for="NewClinician.ProfessionalRegistrationNumber" class="form-control" placeholder="ABC-123456" required />
+                <span asp-validation-for="NewClinician.ProfessionalRegistrationNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NewClinician.FirstName"></label>
+                <input asp-for="NewClinician.FirstName" class="form-control" required />
+                <span asp-validation-for="NewClinician.FirstName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NewClinician.LastName"></label>
+                <input asp-for="NewClinician.LastName" class="form-control" required />
+                <span asp-validation-for="NewClinician.LastName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NewClinician.Availability"></label>
+                <input asp-for="NewClinician.Availability" class="form-control" placeholder="e.g., Monday-Friday 9AM-5PM" required />
+                <span asp-validation-for="NewClinician.Availability" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Clinician</button>
+        </form>
+    }
+</div>
+
+<div>
+    <h3>Appointments</h3>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Patient Name</th>
+                <th>AppointmentDate</th>
+                <th>AppointmentType</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var appointment in Model.Schedule.Appointments)
+            {
+                <tr>
+                    <td>@appointment.PatientName</td>
+                    <td>@appointment.AppointmentDate</td>
+                    <td>@appointment.AppointmentType</td>
+                    <td>
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <form asp-action="CancelAppointment" asp-route-id="@Model.Schedule.ScheduleId" asp-route-appointmentId="@appointment.AppointmentId" method="post" class="d-inline">
+                                <button type="submit" class="btn btn-danger btn-sm">Cancel</button>
+                            </form>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4>Add New Appointment</h4>
+    <form asp-action="AddAppointment" asp-route-id="@Model.Schedule.ScheduleId" method="post">
+        <div class="form-group">
+            <label asp-for="NewAppointment.PatientName"></label>
+            <input asp-for="NewAppointment.PatientName" class="form-control" required />
+            <span asp-validation-for="NewAppointment.PatientName" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="NewAppointment.AppointmentDate"></label>
+            <input asp-for="NewAppointment.AppointmentDate" type="date" class="form-control" id="appointmentDate" required />
+            <span asp-validation-for="NewAppointment.AppointmentDate" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label>Clinician</label>
+            <select asp-for="SelectedClinicianIdForAppointment" class="form-control" id="appointmentClinician" required>
+                <option value="">Select a clinician</option>
+                @foreach (var clinician in Model.Schedule.Clinicians)
+                {
+                    <option value="@clinician.ClinicianId">@clinician.FullName</option>
+                }
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Appointment Time</label>
+            <select name="NewAppointmentTime" class="form-control" id="appointmentTime" required>
+                <option value="">Select date and clinician first</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label asp-for="NewAppointment.AppointmentType"></label>
+            <select asp-for="NewAppointment.AppointmentType" class="form-control" required>
+                <option value="">Select appointment type</option>
+                <option value="InPerson">In Person</option>
+                <option value="Phone">Phone</option>
+                <option value="Video">Video</option>
+            </select>
+            <span asp-validation-for="NewAppointment.AppointmentType" class="text-danger"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Add Appointment</button>
+    </form>
+</div>
+
+@if (User.IsInRole("Admin"))
+{
+    <div class="mt-4">
+        <h3>Add Clinician Availability</h3>
+        <form asp-action="AddAvailability" asp-route-id="@Model.Schedule.ScheduleId" method="post">
+            <div class="form-row">
+                <div class="form-group col-md-4">
+                    <label>Clinician</label>
+                    <select asp-for="NewAvailabilityClinicianId" class="form-control" required>
+                        <option value="">Select a clinician</option>
+                        @foreach (var clinician in Model.Schedule.Clinicians)
+                        {
+                            <option value="@clinician.ClinicianId">@clinician.FullName</option>
+                        }
+                    </select>
+                </div>
+                <div class="form-group col-md-3">
+                    <label>Date</label>
+                    <input asp-for="NewAvailabilityDate" type="date" class="form-control" required />
+                </div>
+                <div class="form-group col-md-2">
+                    <label>Start Time</label>
+                    <select asp-for="NewAvailabilityStartTime" class="form-control" required>
+                        <option value="">Start</option>
+                        @foreach (var time in Model.AllTimes30Min)
+                        {
+                            <option value="@time">@time</option>
+                        }
+                    </select>
+                </div>
+                <div class="form-group col-md-2">
+                    <label>End Time</label>
+                    <select asp-for="NewAvailabilityEndTime" class="form-control" required>
+                        <option value="">End</option>
+                        @foreach (var time in Model.AllTimes30Min)
+                        {
+                            <option value="@time">@time</option>
+                        }
+                    </select>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-success">Add Availability</button>
+        </form>
+
+        <h4 class="mt-3">Availability</h4>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Clinician</th>
+                    <th>Start</th>
+                    <th>End</th>
+                    <th>Booked</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var slot in Model.AvailabilitySlots)
+                {
+                    <tr>
+                        <td>@slot.Clinician?.FullName</td>
+                        <td>@slot.StartDateTime</td>
+                        <td>@slot.EndDateTime</td>
+                        <td>@slot.IsBooked</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+<div>
+    <h3>Appointment Summary</h3>
+    <p>In-Person Appointments: @Model.InPersonCount</p>
+    <p>Phone Appointments: @Model.PhoneCount</p>
+    <p>Video Appointments: @Model.VideoCount</p>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        $(document).ready(function() {
+            function loadAvailableTimes() {
+                var clinicianId = $('#appointmentClinician').val();
+                var date = $('#appointmentDate').val();
+                var timeSelect = $('#appointmentTime');
+                
+                if (!clinicianId || !date) {
+                    timeSelect.html('<option value="">Select date and clinician first</option>');
+                    return;
+                }
+                
+                $.get('@Url.Action("GetAvailableTimes", "Schedule", new { id = Model.Schedule.ScheduleId })', {
+                    clinicianId: clinicianId,
+                    date: date
+                }, function(times) {
+                    timeSelect.empty();
+                    if (times.length === 0) {
+                        timeSelect.html('<option value="">No available times</option>');
+                    } else {
+                        timeSelect.append('<option value="">Select a time</option>');
+                        $.each(times, function(i, time) {
+                            timeSelect.append('<option value="' + time + '">' + time + '</option>');
+                        });
+                    }
+                });
+            }
+            
+            $('#appointmentClinician, #appointmentDate').change(loadAvailableTimes);
+        });
+    </script>
+}

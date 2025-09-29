@@ -1,0 +1,4 @@
+﻿@model Schedule
+
+<div class="text-danger" asp-validation-summary="All"></div>
+@await Html.PartialAsync("_ScheduleFormPartial", Model)

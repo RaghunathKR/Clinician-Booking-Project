@@ -1,0 +1,664 @@
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.deps.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.runtimeconfig.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.Development.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.staticwebassets.runtime.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.exe
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.exe
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.deps.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.runtimeconfig.json
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.pdb
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Humanizer.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Core.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Stores.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.dll
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.pdb
+E:\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.pdb
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.AssemblyReference.cache
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.g.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.cache
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.lref
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.baml
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.g.resources
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.GeneratedMSBuildEditorConfig.editorconfig
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfoInputs.cache
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfo.cs
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.CoreCompileInputs.cache
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.Up2Date
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.dll
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\refint\ClinicWPF.dll
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.pdb
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.genruntimeconfig.cache
+E:\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ref\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.Development.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.deps.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.runtimeconfig.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.staticwebassets.runtime.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.staticwebassets.endpoints.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.exe
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.exe
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.deps.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.runtimeconfig.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Core.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Stores.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.AssemblyReference.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.lref
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.g.resources
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfoInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfo.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.CoreCompileInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.Up2Date
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\refint\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.genruntimeconfig.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ref\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.AssemblyReference.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.lref
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.deps.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.runtimeconfig.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.Development.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.staticwebassets.runtime.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.staticwebassets.endpoints.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.exe
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.exe
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.deps.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.runtimeconfig.json
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Core.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Stores.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.g.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.baml
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.g.resources
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfoInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfo.cs
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.CoreCompileInputs.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.Up2Date
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\refint\ClinicWPF.dll
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.pdb
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.genruntimeconfig.cache
+C:\Vijaya\SQATE\High Quality Testing Tools\Project\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ref\ClinicWPF.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.Development.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\appsettings.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.deps.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.runtimeconfig.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.staticwebassets.runtime.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.exe
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.exe
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.deps.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.runtimeconfig.json
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicWPF.pdb
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Humanizer.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Core.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Identity.Stores.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\Clinic.pdb
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\bin\Debug\net8.0-windows\ClinicApp.pdb
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.AssemblyReference.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleListView.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF_MarkupCompile.lref
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\App.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\AddScheduleView.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\LoginView.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\RegisterView.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\Views\ScheduleDetailsView.baml
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.g.resources
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfoInputs.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.AssemblyInfo.cs
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.CoreCompileInputs.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.csproj.Up2Date
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\refint\ClinicWPF.dll
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.pdb
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ClinicWPF.genruntimeconfig.cache
+C:\CANADA\college\Software quality\Sem 1\PROG8051 - HighQuality -Thur\project\final-starting-code (2)\final-starting-code\final-starting-code\ClinicWPF\obj\Debug\net8.0-windows\ref\ClinicWPF.dll
